@@ -16,7 +16,7 @@ resource "aws_wafv2_web_acl" "this" {
   count = var.enable_waf ? 1 : 0
 
   name        = "${local.name}-waf"
-  description = "rosa2 image server (${var.environment})"
+  description = "rosa2 image server, ${var.environment}"
   scope       = "CLOUDFRONT"
 
   default_action {
