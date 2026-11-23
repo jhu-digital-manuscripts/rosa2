@@ -203,9 +203,11 @@ whether the packages were resolved at creation.
   in `vpc-07f503e3b0f8d5f8a`, and AWS permits only one per route table. Enable
   this only in a VPC where nothing else owns the endpoint.
 - **`cors_allowed_origins`** is the stage GitHub Pages origin in `stage.tfvars`
-  and `["*"]` in `prod.tfvars`. `*` is not a data exposure risk, since the API
-  is read-only over public content, but it does let other sites consume the
-  domain's capacity. Narrow prod to the portal origins once they are final.
+  and the two portal origins (`https://archaeologyofreading.org`,
+  `https://dlmm.library.jhu.edu`) in `prod.tfvars`. Origins are scheme and host
+  only, with no trailing slash. `["*"]` would not be a data exposure risk, since
+  the API is read-only over public content, but it would let other sites consume
+  the domain's capacity.
 - **Auto-Tune is explicitly disabled.** T3 instance types do not support it, and
   leaving it unset lets AWS enable it and the apply fails.
 - **The search proxy fails fast and retries once.** `upstream_timeout` is 8 s,

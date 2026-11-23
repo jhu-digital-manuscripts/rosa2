@@ -92,12 +92,12 @@ upstream_attempts = 2
 upstream_backoff  = 0.25
 
 # ---------- API Gateway ----------
-# TODO: replace with the public viewer origin, e.g.
-#   ["https://rosa2.library.jhu.edu"]
-# "*" lets any site issue searches against this endpoint. That is not a data
-# exposure risk — the API is read-only over public content — but it does mean
-# other origins can consume the domain's capacity.
-cors_allowed_origins = ["*"]
+# The two production portals (AoR and DLMM). An origin is scheme and host only:
+# no path and no trailing slash, or it never matches the browser's Origin header.
+cors_allowed_origins = [
+  "https://archaeologyofreading.org",
+  "https://dlmm.library.jhu.edu",
+]
 
 throttle_rate_limit  = 50
 throttle_burst_limit = 100
@@ -111,7 +111,7 @@ enable_api_access_logs = true
 
 # Image built and pushed with rosa-image-server/build-and-push.sh --env prod --push.
 # Empty creates the infrastructure with the service scaled to zero.
-image_server_image_tag = "5.0.8-0bfc1a90"
+image_server_image_tag = ""
 
 # ECS cluster name; every other image server resource is <name_prefix>-image-server.
 image_server_cluster_name = "jhu-iiif-prod-cluster"
