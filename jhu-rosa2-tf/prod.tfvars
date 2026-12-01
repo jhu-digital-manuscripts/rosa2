@@ -148,8 +148,8 @@ image_server_log_retention_days = 30
 # then invalidate the distribution (/*: cached info.json carries the old
 # hostname in its id) and point the DNS CNAME at the
 # image_server_cloudfront_domain_name output. Steps in README.md, "Prod cutover".
-image_server_domain_aliases      = []
-image_server_acm_certificate_arn = ""
+image_server_domain_aliases      = ["image.library.jhu.edu"]
+image_server_acm_certificate_arn = "arn:aws:acm:us-east-1:390157243417:certificate/46d2bc6f-c4f6-4dee-9a1e-947e31510f8e"
 
 # ---------- WAF and monitoring ----------
 image_server_enable_waf     = true

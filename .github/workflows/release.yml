@@ -21,6 +21,7 @@ on:
       opensearch_url:
         description: 'Opensearch _search URL written into the sites (the prod API Gateway endpoint)'
         required: true
+        default: 'https://epwpke2ite.execute-api.us-east-1.amazonaws.com/_search'
         type: string
       aor_site_url:
         description: 'URL the AoR site will be served from'

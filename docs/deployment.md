@@ -311,7 +311,7 @@ Inputs:
 |-------|-------------|---------|
 | `release_version` | Release version (e.g. `2.0.0`) | required |
 | `next_version` | Next development version (e.g. `2.1.0-SNAPSHOT`) | required |
-| `opensearch_url` | Opensearch `_search` URL written into the sites (prod API Gateway endpoint) | required |
+| `opensearch_url` | Opensearch `_search` URL written into the sites (prod API Gateway endpoint) | `https://epwpke2ite.execute-api.us-east-1.amazonaws.com/_search` |
 | `aor_site_url` | URL the AoR site will be served from | `https://archaeologyofreading.org/viewer` |
 | `dlmm_site_url` | URL the DLMM site will be served from | `https://dlmm.library.jhu.edu/viewer` |
 | `image_base_url` | IIIF Image API base URL | `https://image.library.jhu.edu/iiif/3` |
