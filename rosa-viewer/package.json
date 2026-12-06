@@ -17,7 +17,7 @@
     "format:check": "prettier --check \"{src,sites,scripts}/**/*.{js,jsx,mjs,json,css,html}\""
   },
   "dependencies": {
-    "dompurify": "3.4.17",
+    "dompurify": "3.5.1",
     "mirador": "^4.3.0",
     "mirador-image-tools": "^1.0.2"
   },
